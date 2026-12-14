@@ -1,0 +1,6 @@
+# Open Agent Kernel has moved
+
+The Open Agent Kernel documentation now lives at https://openagentkernel.ai.
+
+- https://openagentkernel.ai/llms.txt
+- https://openagentkernel.ai/llms-full.txt

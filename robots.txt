@@ -1,0 +1,5 @@
+# The site has moved to https://openagentkernel.ai; every page here redirects there.
+User-agent: *
+Allow: /
+
+Sitemap: https://kernel.yaala.ai/sitemap.xml
